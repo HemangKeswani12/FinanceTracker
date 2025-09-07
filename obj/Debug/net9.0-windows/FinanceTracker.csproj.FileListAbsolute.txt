@@ -1,0 +1,11 @@
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker.csproj.AssemblyReference.cache
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker\App.baml
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker\MainWindow.baml
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker\Views\LoginView.baml
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker\App.g.cs
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker\MainWindow.g.cs
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker\Views\LoginView.g.cs
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker_MarkupCompile.cache
+C:\Users\heman\Downloads\CS_IA\FinanceTracker\obj\Debug\net9.0-windows\FinanceTracker_MarkupCompile.lref
